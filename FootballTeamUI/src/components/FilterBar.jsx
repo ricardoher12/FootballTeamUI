@@ -20,7 +20,7 @@ export default function FilterBar({ onFilter }) {
     <div>
       <select value={column} onChange={e => setColumn(e.target.value)}>
         {columns.map(c => (
-          <option key={c} value={c}>{c}</option>
+          <option key={c} value={c.replaceAll(" ", "")}>{c}</option>
         ))}
       </select>
 
